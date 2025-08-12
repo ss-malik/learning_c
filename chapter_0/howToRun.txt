@@ -1,0 +1,6 @@
+To run the programme
+oprn terminal in present working directory (use pwd, ls, cd other command to navigate)
+step 1: type gcc helloWorld.c
+step 2: gcc compiler will create, machine understandable helloWorld.exe file
+this file is known a executable file which will going to give us result.
+step 3: to execute programme type./helloWorld.exe
